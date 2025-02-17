@@ -30,7 +30,7 @@
 <pre>
 {
   "isSuccess" : false,
-  "code" : "404",
+  "code" : 404,
   "message" : "없는 URL입니다"
 }
 </pre>
