@@ -8,4 +8,4 @@
 
 ## 기록
 - [회의록](https://github.com/celarim/ATP_Back/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D)
-- [회의록 템플릿] (https://github.com/celarim/ATP_Back/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [회의록 템플릿](https://github.com/celarim/ATP_Back/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%85%9C%ED%94%8C%EB%A6%BF)
