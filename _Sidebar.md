@@ -4,8 +4,8 @@
 
 ## 
 - [패키지 구조](https://github.com/celarim/ATP_Back/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EB%AA%85)
-- 템플릿
 - 컨벤션
 
 ## 기록
 - [회의록](https://github.com/celarim/ATP_Back/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D)
+- [회의록 템플릿] (https://github.com/celarim/ATP_Back/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%ED%85%9C%ED%94%8C%EB%A6%BF)
