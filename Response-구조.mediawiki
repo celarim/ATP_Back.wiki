@@ -223,6 +223,7 @@
 == Success Response 클래스 ==
 <pre>
 {
-  "isSuccess" : true
+  "isSuccess" : true,
+  "result": ...
 }
 </pre>
