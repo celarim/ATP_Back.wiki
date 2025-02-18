@@ -172,16 +172,57 @@
 }
 </pre>
 === 관심 포트폴리오 북마크 실패 ===
+<pre>
+{
+  "isSuccess" : false,
+  "code" : 10306,
+  "message" : "포트폴리오 북마크에 실패했습니다."
+}
+</pre>
 
 === 관심 포트폴리오 북마크 해제 실패 ===
-
+<pre>
+{
+  "isSuccess" : false,
+  "code" : 10307,
+  "message" : "포트폴리오 북마크 해제에 실패했습니다."
+}
+</pre>
 === 관심 종목 등록 실패 ===
-
+<pre>
+{
+  "isSuccess" : false,
+  "code" : 10308,
+  "message" : "관심 종목 등록에 실패했습니다."
+}
+</pre>
 === 관심 종목 삭제 실패 ===
-
+<pre>
+{
+  "isSuccess" : false,
+  "code" : 10309,
+  "message" : "관심 종목 삭제에 실패했습니다."
+}
+</pre>
 === 답글 등록 실패 ===
-
+<pre>
+{
+  "isSuccess" : false,
+  "code" : 40101,
+  "message" : "댓글 작성에 실패했습니다."
+}
+</pre>
 === 답글 삭제 실패 ===
-
+<pre>
+{
+  "isSuccess" : false,
+  "code" : 40102,
+  "message" : "댓글 삭제에 실패했습니다."
+}
+</pre>
 == Success Response 클래스 ==
-<!-- 추가 예정 -->
+<pre>
+{
+  "isSuccess" : true
+}
+</pre>
