@@ -1,4 +1,4 @@
-== Base Response 인터페이스 ==
+== Base Response 클래스 ==
 * 이름: BaseResponse
 {| style="text-align:center"
 ! 이름 !! 타입 !! 설명
