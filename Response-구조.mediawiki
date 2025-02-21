@@ -161,15 +161,16 @@
   "result" : null
 }
 </pre>
-=== 포트폴리오 생성 실패 ===
+=== 로그인 실패 ===
 <pre>
 {
   "isSuccess" : false,
   "code" : "10303",
-  "message" : "포트폴리오를 생성하는 데에 실패했습니다."
+  "message" : "로그인에 실패했습니다."
   "result" : null
 }
 </pre>
+
 === 팔로우 실패 ===
 <pre>
 {
@@ -222,6 +223,15 @@
   "isSuccess" : false,
   "code" : "10309",
   "message" : "관심 종목 삭제에 실패했습니다."
+  "result" : null
+}
+</pre>
+=== 포트폴리오 생성 실패 ===
+<pre>
+{
+  "isSuccess" : false,
+  "code" : "10310",
+  "message" : "포트폴리오를 생성하는 데에 실패했습니다."
   "result" : null
 }
 </pre>
